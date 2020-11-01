@@ -20,6 +20,8 @@ Capable of handling the entire CONUS NAIS stream live; over 16K vessels.
 * AISParser
 
 ## Using the streams project with live AIS base station
+- Running streams "java -jar AISStreamServer.jar"
+
 ### configuration file update
 - add following additional items to the AISParser configuration
 - change the realtime connector host/port
