@@ -20,6 +20,9 @@ Capable of handling the entire CONUS NAIS stream live; over 16K vessels.
 * AISParser
 
 ## Using the streams project
+### configuration file update
+### Websocket test view
+### JSON track object
 
 ## References
 - See AISParser WIKI
