@@ -64,7 +64,169 @@ Capable of handling the entire CONUS NAIS stream live; over 16K vessels.
 - Update the websocket host/port to reflect the end-point clients will connect to get updates.
 - AISClient/index.html file located under references/ is configured to connect to the default config port above.  Update it to connect to the websocket host/port.
 
-### JSON track object
+### JSON track object (2 formats)
+- native parsed message
+```
+{
+  "transponder":"A",
+  "type":1,
+  "typeText":"Position report - Class A Scheduled",
+  "repeat":0,
+  "mmsi":368038090,
+  "status":8,
+  "statusText":"Under way sailing",
+  "rateOfTurn":-127.0,
+  "speed":0.0,
+  "accuracy":false,
+  "logitude":-90.20349,
+  "latitude":29.120314,
+  "course":360.0,
+  "heading":511,
+  "second":50,
+  "maneuver":0,
+  "maneuverText":"Not available (default)",
+  "raim":false,
+  "radio":82156,
+  "commState":{
+	 "syncState":0,
+	 "syncStateText":"UTC direct",
+	 "csSOTDMA":{
+		"accessScheme":"SOTDMA",
+		"timeout":5,
+		"receivedStations":472
+	 }
+  },
+  "commtech":"SOTDMA",
+  "aisVersion":2,
+  "imo":8964836,
+  "callSign":"WDK2707",
+  "shipName":"GOL SAPPHIRE",
+  "shipType":0,
+  "shipTypeText":"Not available (default)",
+  "dimension":{
+	 "toBow":9,
+	 "toStern":35,
+	 "toPort":7,
+	 "toStarboard":4
+  },
+  "epfd":15,
+  "epfdText":"Undefined",
+  "month":0,
+  "hour":24,
+  "day":0,
+  "minute":60,
+  "daught":3.7,
+  "destination":"",
+  "dte":0,
+  "dteText":"Available",
+  "assignedMode":0,
+  "regional":0,
+  "cs":false,
+  "display":false,
+  "dsc":false,
+  "band":false,
+  "msg22":false,
+  "assigned":false,
+  "commFlag":0,
+  "commFlagText":"SOTDMA",
+  "positionHistory":[
+	 {
+		"speed":0.0,
+		"longitude":-90.2035,
+		"latitude":29.120317,
+		"course":360.0,
+		"heading":511,
+		"updateTime":"2020-11-01 23:59:17.017 UTC"
+	 },
+	 {
+		"speed":0.0,
+		"longitude":-90.20348,
+		"latitude":29.120314,
+		"course":360.0,
+		"heading":511,
+		"updateTime":"2020-11-01 23:59:16.016 UTC"
+	 },
+	 {
+		"speed":0.0,
+		"longitude":-90.20348,
+		"latitude":29.120317,
+		"course":360.0,
+		"heading":511,
+		"updateTime":"2020-11-01 23:59:16.016 UTC"
+	 },
+	 {
+		"speed":0.0,
+		"longitude":-90.20347,
+		"latitude":29.12032,
+		"course":360.0,
+		"heading":511,
+		"updateTime":"2020-11-01 23:59:16.016 UTC"
+	 },
+	 {
+		"speed":0.0,
+		"longitude":-90.20347,
+		"latitude":29.1203,
+		"course":360.0,
+		"heading":511,
+		"updateTime":"2020-11-01 23:59:16.016 UTC"
+	 },
+	 {
+		"speed":0.0,
+		"longitude":-90.203476,
+		"latitude":29.120314,
+		"course":360.0,
+		"heading":511,
+		"updateTime":"2020-11-01 23:59:16.016 UTC"
+	 },
+	 {
+		"speed":0.0,
+		"longitude":-90.20348,
+		"latitude":29.120306,
+		"course":360.0,
+		"heading":511,
+		"updateTime":"2020-11-01 23:59:16.016 UTC"
+	 },
+	 {
+		"speed":0.0,
+		"longitude":-90.20349,
+		"latitude":29.12031,
+		"course":360.0,
+		"heading":511,
+		"updateTime":"2020-11-01 23:59:16.016 UTC"
+	 },
+	 {
+		"speed":0.0,
+		"longitude":-90.20348,
+		"latitude":29.120323,
+		"course":360.0,
+		"heading":511,
+		"updateTime":"2020-11-01 23:59:16.016 UTC"
+	 },
+	 {
+		"speed":0.0,
+		"longitude":-90.20348,
+		"latitude":29.120314,
+		"course":360.0,
+		"heading":511,
+		"updateTime":"2020-11-01 23:59:16.016 UTC"
+	 },
+	 {
+		"speed":0.0,
+		"longitude":-90.20348,
+		"latitude":29.120314,
+		"course":360.0,
+		"heading":511,
+		"updateTime":"2020-11-01 23:59:17.017 UTC"
+	 }
+  ],
+  "createTime":"2020-11-01 23:58:29.029 UTC",
+  "updateCounter":487,
+  "period":"PT47.502S",
+  "updateTime":"2020-11-01 23:59:16.016 UTC"
+}
+```
+
+- websocket message is provided in json data array
 ```
 {
    "message":[
