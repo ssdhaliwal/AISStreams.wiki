@@ -65,6 +65,168 @@ Capable of handling the entire CONUS NAIS stream live; over 16K vessels.
 - AISClient/index.html file located under references/ is configured to connect to the default config port above.  Update it to connect to the websocket host/port.
 
 ### JSON track object
+```
+{
+   "message":[
+      "A",
+      1,
+      "Position report - Class A Scheduled",
+      0,
+      368038090,
+      8,
+      "Under way sailing",
+      -127.0,
+      0.0,
+      false,
+      -90.20349,
+      29.120314,
+      360.0,
+      511,
+      50,
+      0,
+      "Not available (default)",
+      false,
+      82156,
+      {
+         "syncState":0,
+         "syncStateText":"UTC direct",
+         "csSOTDMA":{
+            "accessScheme":"SOTDMA",
+            "timeout":5,
+            "receivedStations":472
+         }
+      },
+      "SOTDMA",
+      2,
+      8964836,
+      "WDK2707",
+      "GOL SAPPHIRE",
+      0,
+      "Not available (default)",
+      {
+         "toBow":9,
+         "toStern":35,
+         "toPort":7,
+         "toStarboard":4
+      },
+      15,
+      "Undefined",
+      0,
+      24,
+      0,
+      60,
+      3.7,
+      "",
+      0,
+      "Available",
+      0,
+      0,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      0,
+      "SOTDMA",
+      [
+         {
+            "speed":0.0,
+            "longitude":-90.2035,
+            "latitude":29.120317,
+            "course":360.0,
+            "heading":511,
+            "updateTime":"2020-11-01 23:59:17.017 UTC"
+         },
+         {
+            "speed":0.0,
+            "longitude":-90.20348,
+            "latitude":29.120314,
+            "course":360.0,
+            "heading":511,
+            "updateTime":"2020-11-01 23:59:16.016 UTC"
+         },
+         {
+            "speed":0.0,
+            "longitude":-90.20348,
+            "latitude":29.120317,
+            "course":360.0,
+            "heading":511,
+            "updateTime":"2020-11-01 23:59:16.016 UTC"
+         },
+         {
+            "speed":0.0,
+            "longitude":-90.20347,
+            "latitude":29.12032,
+            "course":360.0,
+            "heading":511,
+            "updateTime":"2020-11-01 23:59:16.016 UTC"
+         },
+         {
+            "speed":0.0,
+            "longitude":-90.20347,
+            "latitude":29.1203,
+            "course":360.0,
+            "heading":511,
+            "updateTime":"2020-11-01 23:59:16.016 UTC"
+         },
+         {
+            "speed":0.0,
+            "longitude":-90.203476,
+            "latitude":29.120314,
+            "course":360.0,
+            "heading":511,
+            "updateTime":"2020-11-01 23:59:16.016 UTC"
+         },
+         {
+            "speed":0.0,
+            "longitude":-90.20348,
+            "latitude":29.120306,
+            "course":360.0,
+            "heading":511,
+            "updateTime":"2020-11-01 23:59:16.016 UTC"
+         },
+         {
+            "speed":0.0,
+            "longitude":-90.20349,
+            "latitude":29.12031,
+            "course":360.0,
+            "heading":511,
+            "updateTime":"2020-11-01 23:59:16.016 UTC"
+         },
+         {
+            "speed":0.0,
+            "longitude":-90.20348,
+            "latitude":29.120323,
+            "course":360.0,
+            "heading":511,
+            "updateTime":"2020-11-01 23:59:16.016 UTC"
+         },
+         {
+            "speed":0.0,
+            "longitude":-90.20348,
+            "latitude":29.120314,
+            "course":360.0,
+            "heading":511,
+            "updateTime":"2020-11-01 23:59:16.016 UTC"
+         },
+         {
+            "speed":0.0,
+            "longitude":-90.20348,
+            "latitude":29.120314,
+            "course":360.0,
+            "heading":511,
+            "updateTime":"2020-11-01 23:59:17.017 UTC"
+         }
+      ],
+      "2020-11-01 23:58:29.029 UTC",
+      487,
+      "PT47.502S",
+      "2020-11-01 23:59:16.016 UTC"
+   ],
+   "state":"update"
+}
+```
 
 ## References
 - See AISParser WIKI
