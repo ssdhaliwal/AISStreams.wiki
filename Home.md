@@ -38,6 +38,12 @@ Capable of handling the entire CONUS NAIS stream live; over 16K vessels.
 		<key name="latency.cleanup.span">5</key>
 		<key name="latency.purge.span">15</key>
 		<key name="latency.purge.days">1</key>
+		<key name="processing.threads">20</key>
+		<!--  all/6, debug/5, info/4, warn/3, error/2, fatal/1, none/0 -->
+		<key name="processing.debug">error</key>
+		<key name="sender.port">31414</key>
+		<key name="sender.file">E:\development\opt\nbspace-mars\AISParser\references\test\003669771_20200825.log</key>
+		<key name="sender.interval">0</key>
 		<activeList>realtime</activeList>
 ...
 		<service name="realtime">
@@ -53,6 +59,8 @@ Capable of handling the entire CONUS NAIS stream live; over 16K vessels.
 				<key name="log.rollover.periodicity">MINUTE</key>
 				<key name="site.name">NAIS</key>
 				<key name="site.id">1004</key>
+				<!--  raw, matched, none (note logging will affect performance) -->
+				<key name="log.type">matched</key>
 			</attributes>
 		</service>
 	</services>
@@ -129,6 +137,15 @@ Capable of handling the entire CONUS NAIS stream live; over 16K vessels.
   "assigned":false,
   "commFlag":0,
   "commFlagText":"SOTDMA",
+  "aidType":"",
+  "aidTypeText":"",
+  "offPosition":"",
+  "virtualAid":"",
+  "partNumber":"",
+  "auxiliary":"",
+  "vendorId":"",
+  "model":"",
+  "serial":"",
   "positionHistory":[
 	 {
 		"speed":0.0,
@@ -291,6 +308,15 @@ Capable of handling the entire CONUS NAIS stream live; over 16K vessels.
       false,
       0,
       "SOTDMA",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
       [
          {
             "speed":0.0,
