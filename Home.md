@@ -1,5 +1,5 @@
 # AISStreams
-### AIS Live Vessel Tracker (updated for development release)
+### AIS Live Vessel Tracker (v1.0.4)
 
 Capable of handling the entire CONUS NAIS stream live; over 16K vessels.  
 - Supports MSGs 1, 2, 3, 5, 18, 19, and 9.
@@ -392,3 +392,5 @@ Capable of handling the entire CONUS NAIS stream live; over 16K vessels.
 
 ## References
 - See AISParser WIKI
+
+## Release notes
